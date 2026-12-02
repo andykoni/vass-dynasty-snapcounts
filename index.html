@@ -812,6 +812,11 @@ fetch('data.json?' + Date.now())
               ? Number(currentWeekRecord.defense_snaps || 0)
               : Number(currentWeekRecord.offense_snaps || 0);
           const hasCurrentWeekSnaps = currentWeekSnaps > 0;
+          const currentWeekPct = !hasCurrentWeekSnaps
+            ? 0
+            : x.unit === 'IDP'
+              ? Number(currentWeekRecord.defense_pct || 0)
+              : Number(currentWeekRecord.offense_pct || 0);
 
           const trendText = !hasCurrentWeekSnaps || x.delta == null
             ? ''
@@ -861,31 +866,20 @@ fetch('data.json?' + Date.now())
               </td>
 
               <td class="num">
-                ${x.snaps == null ? '—' : x.snaps}
+                ${currentWeekSnaps}
               </td>
 
               <td class="num">
-
-                ${x.pct == null
-                  ? '—'
-                  : x.pct.toFixed(1) + '%'
-                }
-
-                ${
-                  x.pct != null
-                    ? `
-                      <span class="bar">
-                        <span
-                          class="fill"
-                          style="width:${Math.min(
-                            100,
-                            Math.max(0, x.pct)
-                          )}%"
-                        ></span>
-                      </span>
-                    `
-                    : ''
-                }
+                ${currentWeekPct.toFixed(1) + '%'}
+                <span class="bar">
+                  <span
+                    class="fill"
+                    style="width:${Math.min(
+                      100,
+                      Math.max(0, currentWeekPct)
+                    )}%"
+                  ></span>
+                </span>
 
               </td>
 
@@ -945,13 +939,22 @@ fetch('data.json?' + Date.now())
       $('detailMeta').textContent =
         `${x.team || 'NFL team pending'} · ${x.position || ''} · ${x.leagues.join(', ')}`;
 
-      $('dSnaps').textContent =
-        x.snaps == null ? '—' : x.snaps;
+      const detailWeekRecord = (x.history || []).find(
+        h => Number(h.week) === Number(D.week)
+      );
+      const detailWeekSnaps = !detailWeekRecord
+        ? 0
+        : x.unit === 'IDP'
+          ? Number(detailWeekRecord.defense_snaps || 0)
+          : Number(detailWeekRecord.offense_snaps || 0);
+      const detailWeekPct = detailWeekSnaps === 0
+        ? 0
+        : x.unit === 'IDP'
+          ? Number(detailWeekRecord.defense_pct || 0)
+          : Number(detailWeekRecord.offense_pct || 0);
 
-      $('dPct').textContent =
-        x.pct == null
-          ? '—'
-          : x.pct.toFixed(1) + '%';
+      $('dSnaps').textContent = detailWeekSnaps;
+      $('dPct').textContent = detailWeekPct.toFixed(1) + '%';
 
       $('dAvg').textContent =
         x.avg_3wk == null
