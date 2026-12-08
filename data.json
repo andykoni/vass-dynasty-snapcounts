@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "updated_at": "2026-12-07T22:36:07Z",
+  "updated_at": "2026-12-08T21:13:18Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -2521,12 +2521,12 @@
         }
       ],
       "pfr_id": "LoveJu00",
-      "snaps": 63,
-      "pct": 98.0,
-      "avg_3wk": 99.3,
-      "season_avg": 98.5,
-      "delta": -2.0,
-      "trend": 0,
+      "snaps": 48,
+      "pct": 86.0,
+      "avg_3wk": 94.7,
+      "season_avg": 97.4,
+      "delta": -12.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -2627,6 +2627,16 @@
           "defense_pct": 98.0,
           "st_snaps": 5,
           "st_pct": 18.0
+        },
+        {
+          "week": 13,
+          "team": "SEA",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 48,
+          "defense_pct": 86.0,
+          "st_snaps": 2,
+          "st_pct": 9.0
         }
       ]
     },
@@ -4440,11 +4450,11 @@
         }
       ],
       "pfr_id": "PickGe00",
-      "snaps": 59,
-      "pct": 77.0,
-      "avg_3wk": 80.3,
-      "season_avg": 78.6,
-      "delta": 2.0,
+      "snaps": 41,
+      "pct": 73.0,
+      "avg_3wk": 75.0,
+      "season_avg": 78.2,
+      "delta": -4.0,
       "trend": 0,
       "history": [
         {
@@ -4552,6 +4562,16 @@
           "team": "DAL",
           "offense_snaps": 59,
           "offense_pct": 77.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 13,
+          "team": "DAL",
+          "offense_snaps": 41,
+          "offense_pct": 73.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -4910,12 +4930,12 @@
         }
       ],
       "pfr_id": "BellMa01",
-      "snaps": 6,
-      "pct": 10.0,
-      "avg_3wk": 48.3,
+      "snaps": 0,
+      "pct": null,
+      "avg_3wk": 40.0,
       "season_avg": 43.0,
-      "delta": -60.0,
-      "trend": -1,
+      "delta": null,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -5036,6 +5056,16 @@
           "defense_pct": 10.0,
           "st_snaps": 24,
           "st_pct": 71.0
+        },
+        {
+          "week": 13,
+          "team": "DAL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 20,
+          "st_pct": 91.0
         }
       ]
     },
@@ -5060,12 +5090,12 @@
         }
       ],
       "pfr_id": "ThomJa04",
-      "snaps": 50,
-      "pct": 83.0,
-      "avg_3wk": 75.0,
-      "season_avg": 81.2,
-      "delta": 41.0,
-      "trend": 1,
+      "snaps": 54,
+      "pct": 86.0,
+      "avg_3wk": 70.3,
+      "season_avg": 82.2,
+      "delta": 3.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -5104,6 +5134,16 @@
           "offense_pct": null,
           "defense_snaps": 50,
           "defense_pct": 83.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 13,
+          "team": "DAL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 54,
+          "defense_pct": 86.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -5418,12 +5458,12 @@
         }
       ],
       "pfr_id": "LawrMa01",
-      "snaps": 40,
-      "pct": 49.0,
-      "avg_3wk": 48.7,
-      "season_avg": 40.2,
-      "delta": 4.0,
-      "trend": 0,
+      "snaps": 26,
+      "pct": 41.0,
+      "avg_3wk": 45.0,
+      "season_avg": 40.3,
+      "delta": -8.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -5504,6 +5544,16 @@
           "defense_pct": 49.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 13,
+          "team": "DAL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 26,
+          "defense_pct": 41.0,
+          "st_snaps": 8,
+          "st_pct": 36.0
         }
       ]
     },
@@ -10738,11 +10788,11 @@
         }
       ],
       "pfr_id": "OgboOt00",
-      "snaps": 22,
-      "pct": 37.0,
-      "avg_3wk": 39.0,
-      "season_avg": 42.9,
-      "delta": 2.0,
+      "snaps": 25,
+      "pct": 40.0,
+      "avg_3wk": 37.3,
+      "season_avg": 42.7,
+      "delta": 3.0,
       "trend": 0,
       "history": [
         {
@@ -10864,6 +10914,16 @@
           "defense_pct": 37.0,
           "st_snaps": 5,
           "st_pct": 15.0
+        },
+        {
+          "week": 13,
+          "team": "DAL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 25,
+          "defense_pct": 40.0,
+          "st_snaps": 5,
+          "st_pct": 23.0
         }
       ]
     },
@@ -15156,296 +15216,6 @@
       ]
     },
     {
-      "player_id": "15001",
-      "player": "Kamren Curl",
-      "position": "S",
-      "unit": "IDP",
-      "team": "LA",
-      "leagues": [
-        "EGS SFX"
-      ],
-      "status": [
-        {
-          "league": "EGS SFX",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "CurlKa00",
-      "snaps": 76,
-      "pct": 100.0,
-      "avg_3wk": 95.3,
-      "season_avg": 94.2,
-      "delta": 0.0,
-      "trend": 0,
-      "history": [
-        {
-          "week": 1,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 30,
-          "defense_pct": 46.0,
-          "st_snaps": 1,
-          "st_pct": 5.0
-        },
-        {
-          "week": 2,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 58,
-          "defense_pct": 100.0,
-          "st_snaps": 1,
-          "st_pct": 4.0
-        },
-        {
-          "week": 3,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 66,
-          "defense_pct": 99.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 4,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 61,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 5,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 64,
-          "defense_pct": 100.0,
-          "st_snaps": 1,
-          "st_pct": 3.0
-        },
-        {
-          "week": 6,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 72,
-          "defense_pct": 100.0,
-          "st_snaps": 2,
-          "st_pct": 8.0
-        },
-        {
-          "week": 7,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 67,
-          "defense_pct": 99.0,
-          "st_snaps": 1,
-          "st_pct": 4.0
-        },
-        {
-          "week": 8,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 61,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 9,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 62,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 10,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 30,
-          "defense_pct": 86.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 12,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 46,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 13,
-          "team": "LA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 76,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        }
-      ]
-    },
-    {
-      "player_id": "15365",
-      "player": "Trevon Moehrig",
-      "position": "S",
-      "unit": "IDP",
-      "team": "CAR",
-      "leagues": [
-        "EGS SFX"
-      ],
-      "status": [
-        {
-          "league": "EGS SFX",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "MoehTr00",
-      "snaps": 73,
-      "pct": 96.0,
-      "avg_3wk": 95.0,
-      "season_avg": 95.8,
-      "delta": 7.0,
-      "trend": 1,
-      "history": [
-        {
-          "week": 1,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 75,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 2,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 59,
-          "defense_pct": 86.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 3,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 70,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 4,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 71,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 6,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 64,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 7,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 50,
-          "defense_pct": 79.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 8,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 69,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 9,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 75,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 10,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 63,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 11,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 65,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 12,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 63,
-          "defense_pct": 89.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 13,
-          "team": "CAR",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 73,
-          "defense_pct": 96.0,
-          "st_snaps": 0,
-          "st_pct": null
-        }
-      ]
-    },
-    {
       "player_id": "17576",
       "player": "Dillon Thieneman",
       "position": "S",
@@ -16437,121 +16207,6 @@
           "defense_pct": 61.0,
           "st_snaps": 4,
           "st_pct": 15.0
-        }
-      ]
-    },
-    {
-      "player_id": "17207",
-      "player": "Marques Sigle",
-      "position": "S",
-      "unit": "IDP",
-      "team": "SF",
-      "leagues": [
-        "EGS SFX"
-      ],
-      "status": [
-        {
-          "league": "EGS SFX",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "SiglMa00",
-      "snaps": 56,
-      "pct": 89.0,
-      "avg_3wk": 78.3,
-      "season_avg": 77.3,
-      "delta": 13.0,
-      "trend": 1,
-      "history": [
-        {
-          "week": 1,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 61,
-          "defense_pct": 100.0,
-          "st_snaps": 8,
-          "st_pct": 40.0
-        },
-        {
-          "week": 2,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 59,
-          "defense_pct": 100.0,
-          "st_snaps": 10,
-          "st_pct": 40.0
-        },
-        {
-          "week": 3,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 72,
-          "defense_pct": 83.0,
-          "st_snaps": 13,
-          "st_pct": 41.0
-        },
-        {
-          "week": 4,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 45,
-          "defense_pct": 68.0,
-          "st_snaps": 7,
-          "st_pct": 27.0
-        },
-        {
-          "week": 9,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 28,
-          "defense_pct": 56.0,
-          "st_snaps": 14,
-          "st_pct": 67.0
-        },
-        {
-          "week": 10,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 45,
-          "defense_pct": 54.0,
-          "st_snaps": 22,
-          "st_pct": 67.0
-        },
-        {
-          "week": 11,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 47,
-          "defense_pct": 70.0,
-          "st_snaps": 15,
-          "st_pct": 62.0
-        },
-        {
-          "week": 12,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 51,
-          "defense_pct": 76.0,
-          "st_snaps": 17,
-          "st_pct": 61.0
-        },
-        {
-          "week": 13,
-          "team": "SF",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 56,
-          "defense_pct": 89.0,
-          "st_snaps": 13,
-          "st_pct": 50.0
         }
       ]
     },
