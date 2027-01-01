@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 16,
-  "updated_at": "2026-12-31T17:01:06Z",
+  "week": 17,
+  "updated_at": "2027-01-01T17:10:47Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -1311,12 +1311,12 @@
         }
       ],
       "pfr_id": "AndrMa00",
-      "snaps": 52,
-      "pct": 65.0,
-      "avg_3wk": 63.0,
-      "season_avg": 61.9,
-      "delta": -1.0,
-      "trend": 0,
+      "snaps": 29,
+      "pct": 45.0,
+      "avg_3wk": 58.7,
+      "season_avg": 60.9,
+      "delta": -20.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -1463,6 +1463,16 @@
           "team": "BAL",
           "offense_snaps": 52,
           "offense_pct": 65.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 17,
+          "team": "BAL",
+          "offense_snaps": 29,
+          "offense_pct": 45.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -7254,10 +7264,10 @@
         }
       ],
       "pfr_id": "YounCo01",
-      "snaps": 20,
-      "pct": 32.0,
-      "avg_3wk": 38.7,
-      "season_avg": 30.1,
+      "snaps": 18,
+      "pct": 23.0,
+      "avg_3wk": 32.0,
+      "season_avg": 29.5,
       "delta": -9.0,
       "trend": -1,
       "history": [
@@ -7380,6 +7390,16 @@
           "defense_pct": null,
           "st_snaps": 8,
           "st_pct": 28.0
+        },
+        {
+          "week": 17,
+          "team": "CIN",
+          "offense_snaps": 18,
+          "offense_pct": 23.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 8,
+          "st_pct": 24.0
         }
       ]
     },
@@ -7619,12 +7639,12 @@
         }
       ],
       "pfr_id": "HibnMa00",
-      "snaps": 48,
-      "pct": 60.0,
-      "avg_3wk": 54.3,
-      "season_avg": 47.9,
-      "delta": 18.0,
-      "trend": 1,
+      "snaps": 41,
+      "pct": 63.0,
+      "avg_3wk": 55.0,
+      "season_avg": 48.9,
+      "delta": 3.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -7765,6 +7785,16 @@
           "defense_pct": null,
           "st_snaps": 6,
           "st_pct": 16.0
+        },
+        {
+          "week": 17,
+          "team": "BAL",
+          "offense_snaps": 41,
+          "offense_pct": 63.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 8,
+          "st_pct": 24.0
         }
       ]
     },
@@ -8404,10 +8434,10 @@
         }
       ],
       "pfr_id": "BrowCh10",
-      "snaps": 45,
-      "pct": 71.0,
-      "avg_3wk": 72.3,
-      "season_avg": 69.0,
+      "snaps": 46,
+      "pct": 60.0,
+      "avg_3wk": 71.0,
+      "season_avg": 68.4,
       "delta": -11.0,
       "trend": -1,
       "history": [
@@ -8546,6 +8576,16 @@
           "team": "CIN",
           "offense_snaps": 45,
           "offense_pct": 71.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 17,
+          "team": "CIN",
+          "offense_snaps": 46,
+          "offense_pct": 60.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -9584,11 +9624,11 @@
         }
       ],
       "pfr_id": "StarMa00",
-      "snaps": 67,
+      "snaps": 77,
       "pct": 100.0,
       "avg_3wk": 99.3,
-      "season_avg": 97.3,
-      "delta": 2.0,
+      "season_avg": 97.5,
+      "delta": 0.0,
       "trend": 0,
       "history": [
         {
@@ -9740,6 +9780,16 @@
           "defense_pct": 100.0,
           "st_snaps": 12,
           "st_pct": 32.0
+        },
+        {
+          "week": 17,
+          "team": "BAL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 77,
+          "defense_pct": 100.0,
+          "st_snaps": 9,
+          "st_pct": 27.0
         }
       ]
     },
@@ -12184,12 +12234,12 @@
         }
       ],
       "pfr_id": "YounZi00",
-      "snaps": 48,
-      "pct": 72.0,
-      "avg_3wk": 70.7,
-      "season_avg": 42.7,
-      "delta": -1.0,
-      "trend": 0,
+      "snaps": 62,
+      "pct": 81.0,
+      "avg_3wk": 75.3,
+      "season_avg": 45.1,
+      "delta": 9.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -12340,6 +12390,16 @@
           "defense_pct": 72.0,
           "st_snaps": 6,
           "st_pct": 16.0
+        },
+        {
+          "week": 17,
+          "team": "BAL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 62,
+          "defense_pct": 81.0,
+          "st_snaps": 10,
+          "st_pct": 30.0
         }
       ]
     },
@@ -13544,11 +13604,11 @@
         }
       ],
       "pfr_id": "MeyeDo00",
-      "snaps": 19,
-      "pct": 31.0,
-      "avg_3wk": 28.0,
-      "season_avg": 38.2,
-      "delta": 4.0,
+      "snaps": 23,
+      "pct": 30.0,
+      "avg_3wk": 29.3,
+      "season_avg": 37.7,
+      "delta": -1.0,
       "trend": 0,
       "history": [
         {
@@ -13700,6 +13760,16 @@
           "defense_pct": null,
           "st_snaps": 5,
           "st_pct": 19.0
+        },
+        {
+          "week": 17,
+          "team": "CIN",
+          "offense_snaps": 23,
+          "offense_pct": 30.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 9,
+          "st_pct": 27.0
         }
       ]
     },
@@ -15463,12 +15533,12 @@
         }
       ],
       "pfr_id": "FlowZa00",
-      "snaps": 64,
-      "pct": 80.0,
-      "avg_3wk": 82.0,
-      "season_avg": 74.6,
-      "delta": -9.0,
-      "trend": -1,
+      "snaps": 57,
+      "pct": 88.0,
+      "avg_3wk": 85.7,
+      "season_avg": 75.5,
+      "delta": 8.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -15605,6 +15675,16 @@
           "team": "BAL",
           "offense_snaps": 64,
           "offense_pct": 80.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 17,
+          "team": "BAL",
+          "offense_snaps": 57,
+          "offense_pct": 88.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
